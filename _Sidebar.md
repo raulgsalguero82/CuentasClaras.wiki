@@ -1,7 +1,7 @@
 <p align="center"> <img src="https://github.com/raulgsalguero82/CuentasClaras/blob/master/wikiImages/SmallLogo.png" /> </p>
 <ol>
 <li><h2><a href="https://github.com/raulgsalguero82/CuentasClaras/wiki/Glosario" >Glosario</a></h2></li>
-<li><h2><a href="https://github.com/raulgsalguero82/CuentasClaras/wiki/Diagrama de clases" >Diagrama de clases</a></h2></li>
+<li><h2><a href="https://github.com/raulgsalguero82/CuentasClaras/wiki/DiagramaDeClases" >Diagrama de clases</a></h2></li>
 <li> <h2>Historias de Usuario</h2> </li>
 <ol>
 <li><a href="https://github.com/raulgsalguero82/CuentasClaras/wiki/HU001" >HU001-Descripción de la Aplicación</a></li>
